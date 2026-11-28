@@ -20,6 +20,8 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 
+html, body { overflow-x: clip; }
+
 html { scroll-behavior: smooth; scroll-padding-top: 92px; }
 
 body {
@@ -1977,7 +1979,6 @@ input:focus-visible, textarea:focus-visible, a:focus-visible, button:focus-visib
   .nav-actions { gap: 4px; }
   .nav-actions .cv-btn { width: 40px; flex: 0 0 40px; padding: 0; gap: 0; }
   .nav-actions .cv-btn span { display: none; }
-  .hero { overflow-x: clip; }
   .orbit { width: min(400px, 100%); }
   .ring-outer li { transform: rotate(calc(var(--i) * 36deg)) translateY(-44cqmin); }
   .portrait { width: 48%; height: 48%; }
