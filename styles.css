@@ -1954,6 +1954,11 @@ input:focus-visible, textarea:focus-visible, a:focus-visible, button:focus-visib
     max-width: none;
   }
   .timeline time { padding-top: 0; padding-bottom: 8px; }
+  .event-top { flex-wrap: wrap; }
+  .event-top .bac-mention {
+    flex: 0 0 calc(100% - 64px);
+    margin: 0 0 0 64px;
+  }
   .hero {
     min-height: 0;
     padding-top: 8px;
@@ -1967,13 +1972,25 @@ input:focus-visible, textarea:focus-visible, a:focus-visible, button:focus-visib
 }
 
 @media (max-width: 720px) {
-  .orbit { width: min(400px, 94vw); }
+  .header-bar { grid-template-columns: auto minmax(0, 1fr); gap: 4px; }
+  .brand { font-size: 1.8rem; }
+  .nav-actions { gap: 4px; }
+  .nav-actions .cv-btn { width: 40px; flex: 0 0 40px; padding: 0; gap: 0; }
+  .nav-actions .cv-btn span { display: none; }
+  .hero { overflow-x: clip; }
+  .orbit { width: min(400px, 100%); }
+  .ring-outer li { transform: rotate(calc(var(--i) * 36deg)) translateY(-44cqmin); }
   .portrait { width: 48%; height: 48%; }
   .ring-outer li { width: 36px; height: 36px; margin: -18px 0 0 -18px; }
   .ring-inner li { width: 32px; height: 32px; margin: -16px 0 0 -16px; }
   .facts, .route, .route-stops, .skill-card ul { grid-template-columns: 1fr; }
   .route-visual { max-width: 280px; }
   h1 { font-size: clamp(1.85rem, 8.4vw, 2.45rem); }
+}
+
+@media (max-width: 340px) {
+  .brand { font-size: 1.55rem; }
+  .timeline time, .timeline .nowrap { white-space: normal; }
 }
 
 @media (prefers-reduced-motion: reduce) {
