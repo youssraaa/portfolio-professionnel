@@ -358,6 +358,7 @@ body.dark .shot-viewer {
   color: var(--ink);
 }
 body.dark #projects .name-plate { color: #4A2340; }
+body.dark #skills img { filter: brightness(0) invert(1); }
 
 .hero, .section, .site-footer {
   width: min(1120px, calc(100% - 40px));
@@ -683,7 +684,7 @@ h1 {
   padding: 28px 32px;
   background:
     radial-gradient(22rem 18rem at 0% 40%, rgba(232, 69, 143, 0.1), transparent 68%),
-    #fff;
+    var(--paper);
   border: 2px solid #F48CB8;
   border-radius: 28px;
   box-shadow: var(--shadow);
@@ -1186,6 +1187,7 @@ h1 {
 #projects .project:hover .browser img {
   transform: scale(1.045);
 }
+#projects .project:hover .browser img.full-shot { transform: none; }
 #projects .case-num {
   display: inline-block;
   transition: transform 0.35s ease;
@@ -1270,10 +1272,19 @@ h1 {
 
 .case-links svg { width: 22px; height: 22px; flex: 0 0 auto; }
 .case-links > :only-child,
-.case-links > :nth-child(3):last-child { grid-column: 1 / -1; }
+.case-links > :nth-child(3):last-child,
+.case-links > :nth-child(5):last-child { grid-column: 1 / -1; }
 .case-links .case-preview { background: #8D6BCF; }
 .case-links .case-demo { background: #C45C8A; }
 .case-links .case-code { background: #6B3A58; }
+
+.project-portfolio .case-links { grid-template-columns: 1fr; }
+.project-ventements-mobile .case-links { grid-template-columns: 1fr; }
+.project-ventements-web .case-links .case-demo {
+  grid-column: 1 / -1;
+  justify-self: center;
+  width: calc(50% - 5px);
+}
 
 #projects .project-showcase .browser {
   flex: 1 1 auto;
@@ -1314,6 +1325,14 @@ h1 {
   object-position: top center;
   background: #fff;
 }
+#projects .project-showcase .browser:has(img.full-shot) { flex: 0 0 auto; }
+#projects .project-showcase .browser img.full-shot {
+  height: auto;
+  min-height: 0;
+  flex: 0 0 auto;
+  object-fit: contain;
+  object-position: center;
+}
 #projects .browser.preview-name {
   flex: 0 0 auto;
   min-height: 168px;
@@ -1352,7 +1371,7 @@ h1 {
 }
 #projects .project-showcase .browser.preview-phone img.phone-shot {
   width: auto;
-  height: 620px;
+  height: min(100vh, 760px);
   max-width: 100%;
   max-height: none;
   align-self: center;
@@ -1496,11 +1515,13 @@ h1 {
 
 .shot-viewer img {
   display: block;
-  width: 100%;
+  width: auto;
+  max-width: 100%;
   max-height: 72vh;
   object-fit: contain;
   background: #fff7fb;
   border-radius: 16px;
+  margin: 0 auto;
 }
 
 .shot-viewer figcaption {
