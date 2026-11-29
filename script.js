@@ -61,7 +61,10 @@ function setupContactForm() {
     event.preventDefault();
 
     const data = new FormData(form);
-    if (String(data.get("_honey") || "").trim()) return;
+    if (String(data.get("_honey") || "").trim()) {
+      setStatus(status, t("L'envoi n'a pas abouti. Écrivez directement à youssradahouane1@gmail.com."), true);
+      return;
+    }
 
     const name = String(data.get("name") || "").trim();
     const email = String(data.get("email") || "").trim();
