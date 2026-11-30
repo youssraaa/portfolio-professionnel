@@ -321,6 +321,7 @@ window.PAGE_EN = {
   "Application web interne pour gérer les réservations de transport, les trajets et les missions des chauffeurs.": "Internal web application to manage transport bookings, trips and driver missions.",
   "Analyse des besoins, puis règles de gestion pour les véhicules, les disponibilités et les plannings.": "Needs analysis, then business rules for vehicles, availability and schedules.",
   "Conception des API REST et développement du backend.": "REST API design and backend development.",
+  "Participation au développement de la partie frontend avec Angular.": "Contributed to frontend development with Angular.",
   "Stage · Agadir · oct. 2023 — mars 2024": "Internship · Agadir · Oct 2023 — Mar 2024",
   "oct. 2023 — mars 2024": "Oct 2023 — Mar 2024",
   "Portfolio de Youssra Dahouane, diplômée d'un Master MIAGE à l'Université de Lille. Profil hybride, fonctionnel et technique : analyse des besoins, assistance à maîtrise d'ouvrage, tests et développement.": "Portfolio of Youssra Dahouane, MIAGE Master's graduate from the University of Lille. A hybrid profile, both functional and technical: requirements analysis, business analysis, testing and development."
